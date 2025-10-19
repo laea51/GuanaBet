@@ -1,0 +1,5 @@
+{
+  "name": "GuanaBet - Peer-to-Peer Betting",
+  "description": "A decentralized peer-to-peer betting application where users can create bets on events with multiple outcomes, fund a pool, and invite others to participate. Features a dispute resolution system involving social consensus and an optional final referee.",
+  "requestFramePermissions": []
+}
